@@ -1,0 +1,3 @@
+# This is a placeholder for the gradle wrapper jar file
+# In a real project, this would be the actual binary file
+# For this demo, we'll create it when running gradle wrapper
